@@ -2,8 +2,8 @@
 	"schemaVersion": 1,
 	"id": "knock_on_doors",
 	"version": "${version}",
-	"name": "Knock on Doors",
-	"description": "Mod allowing for a knocking noise similar to zombine's when a player attacks a door.",
+	"name": "Knock On Doors",
+	"description": "Mod allowing for a knocking noise similar to zombie's when a player attacks a door.",
     "authors": [
         "crimulus",
         "LukeGrahamLandry"
@@ -34,7 +34,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.5",
-		"minecraft": ">=26.3",
+		"minecraft": ">=26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
